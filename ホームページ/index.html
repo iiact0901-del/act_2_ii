@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KARAOKE BAR ACT II（アクトツー）| 新宿三丁目のカラオケバー</title>
+  <meta name="description" content="夢を追いかけるスタッフや圧巻の歌唱力を持つ「歌うまスタッフ」が接客！心地よい生歌を聴きながらゆっくりお酒を楽しんだり、一緒に歌って盛り上がれる新宿三丁目のカラオケバー『ACT II（アクトツー）』。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#000;--bg-alt:#08070a;--card:#0f0e12;--card2:#15131a;
+      --text:#f3efe8;--muted:#a9a4b0;
+      --gold:#d9b66a;--gold-l:#f0d48f;
+      --pink:#ff2d8a;--cyan:#27e0ea;
+      --line:rgba(217,182,106,.22);
+      --font-en:'Oswald',sans-serif;--font-ja:'Zen Kaku Gothic New',sans-serif;
+    }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:70px}
+    body{background:var(--bg);color:var(--text);font-family:var(--font-ja);line-height:1.8;letter-spacing:.04em;overflow-x:hidden;padding-bottom:60px}
+    @media(min-width:769px){body{padding-bottom:0}}
+    a{color:inherit;text-decoration:none;transition:.3s}
+    img{max-width:100%;height:auto;display:block}
+    ul{list-style:none}
+    strong{color:inherit}
+    :focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+    .container{width:90%;max-width:1080px;margin:0 auto}
+    .section{padding:96px 0;border-bottom:1px solid var(--line);position:relative}
+    .bg-alt{background:radial-gradient(ellipse at 50% 0,rgba(255,45,138,.09),transparent 60%),var(--bg-alt)}
+
+    .section-header{text-align:center;margin-bottom:56px}
+    .section-en{display:block;font-family:var(--font-en);font-size:1rem;letter-spacing:.35em;color:var(--gold);margin-bottom:10px}
+    .section-en::after{content:"";display:block;width:56px;height:1px;margin:14px auto 0;background:linear-gradient(90deg,transparent,var(--pink),transparent);box-shadow:0 0 10px var(--pink)}
+    .section-ja{font-size:clamp(1.4rem,3.5vw,2.2rem);font-weight:700;color:#fff;line-height:1.5}
+    .section-desc{color:var(--muted);font-size:.95rem;margin-top:12px}
+
+    .btn{display:inline-block;padding:14px 34px;font-weight:700;font-size:.95rem;letter-spacing:.1em;border-radius:999px;text-align:center}
+    .btn-neon{background:linear-gradient(135deg,var(--pink),#b0005a);color:#fff;box-shadow:0 0 22px rgba(255,45,138,.45)}
+    .btn-neon:hover{transform:translateY(-2px);box-shadow:0 0 34px rgba(255,45,138,.75)}
+    .btn-tiktok{background:#000;color:#fff;border:1px solid var(--cyan);box-shadow:0 0 18px rgba(39,224,234,.35),inset 0 0 12px rgba(39,224,234,.15)}
+    .btn-tiktok:hover{transform:translateY(-2px);box-shadow:0 0 30px rgba(39,224,234,.65),inset 0 0 14px rgba(39,224,234,.25)}
+    .btn-gold{background:transparent;color:var(--gold-l);border:1px solid var(--gold)}
+    .btn-gold:hover{background:var(--gold);color:#000}
+
+    .site-header{position:fixed;top:0;left:0;width:100%;height:70px;background:rgba(0,0,0,.78);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);z-index:1000}
+    .header-inner{width:92%;max-width:1200px;height:100%;margin:0 auto;display:flex;align-items:center;justify-content:space-between}
+    .header-logo img{height:38px;width:auto}
+    .nav-list{display:flex;align-items:center;gap:22px}
+    .nav-list a{font-family:var(--font-en);font-size:.95rem;letter-spacing:.14em;color:var(--text)}
+    .nav-list a:hover{color:var(--gold-l)}
+    .nav-list .nav-btn{padding:6px 18px;border-radius:20px;color:#fff;font-size:.85rem}
+    .nav-list .nav-btn:hover{color:#fff}
+
+    .hero{position:relative;height:94vh;min-height:580px;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;background:url('https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat}
+    .hero-overlay{position:absolute;inset:0;background:
+      radial-gradient(ellipse at 20% 0,rgba(255,45,138,.38),transparent 55%),
+      radial-gradient(ellipse at 80% 0,rgba(39,224,234,.28),transparent 55%),
+      linear-gradient(to bottom,rgba(0,0,0,.55),rgba(0,0,0,.88) 70%,#000)}
+    .hero-content{position:relative;z-index:2;padding-top:40px;display:flex;flex-direction:column;align-items:center}
+    .hero-logo-img{max-width:380px;width:80%;height:auto;margin-bottom:28px;filter:drop-shadow(0 0 24px rgba(217,182,106,.45))}
+    .hero-lead{font-size:clamp(1.05rem,2.5vw,1.3rem);margin-bottom:38px;font-weight:500;color:var(--text);line-height:2}
+    .hero-lead strong{display:inline-block;font-size:1.6em;font-weight:700;letter-spacing:.14em;background:linear-gradient(100deg,var(--gold-l),var(--pink) 80%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 14px rgba(255,45,138,.35))}
+    .hero-buttons{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+
+    .concept-lead{text-align:center;max-width:820px;margin:0 auto 56px;padding:40px 30px;background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:14px;box-shadow:0 0 40px rgba(255,45,138,.08)}
+    .concept-lead h3{font-size:clamp(1.15rem,2.8vw,1.5rem);color:#fff;margin-bottom:18px;line-height:1.7}
+    .concept-lead h3 span{color:var(--gold-l);border-bottom:2px solid var(--pink);padding-bottom:3px}
+    .concept-lead p{color:var(--muted);font-size:1rem;line-height:2}
+    .concept-lead p strong{color:var(--gold-l)}
+
+    .feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px}
+    .feature-card{background:var(--card);border-radius:14px;overflow:hidden;border:1px solid rgba(255,255,255,.08);transition:transform .3s,border-color .3s,box-shadow .3s}
+    .feature-card:hover{transform:translateY(-4px);border-color:var(--gold);box-shadow:0 10px 40px rgba(217,182,106,.14)}
+    .feature-card img{width:100%;aspect-ratio:16/10;object-fit:cover;filter:brightness(.78) saturate(1.1)}
+    .feature-card-body{padding:26px}
+    .feature-num{font-family:var(--font-en);color:var(--cyan);font-size:.82rem;letter-spacing:.18em}
+    .feature-card h4{font-size:1.18rem;margin:8px 0 12px;color:#fff;line-height:1.5}
+    .feature-card p{font-size:.92rem;color:var(--muted)}
+
+    .system-container{display:grid;gap:36px;max-width:900px;margin:0 auto}
+    .system-box,.menu-category-box{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:14px;padding:40px;box-shadow:0 0 40px rgba(0,0,0,.6)}
+    .system-box-title,.menu-category-title{font-family:var(--font-en);font-size:1.4rem;color:var(--gold-l);letter-spacing:.15em;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:26px;text-align:center}
+    .charge-intro{text-align:center;margin-bottom:24px;font-size:1.05rem;color:#fff}
+    .charge-intro strong{color:var(--gold-l)}
+    .time-slot-list{display:grid;gap:14px;margin-bottom:20px}
+    .time-slot-item{display:flex;justify-content:space-between;align-items:center;background:rgba(255,255,255,.04);padding:16px 20px;border-radius:8px;border-left:3px solid var(--pink);box-shadow:-6px 0 18px -8px var(--pink);flex-wrap:wrap;gap:10px}
+    .time-slot-label{font-weight:700;color:#fff}
+    .time-slot-price{font-family:var(--font-en);font-size:1.02rem;color:var(--gold-l);font-weight:700}
+    .system-subtext{font-size:.88rem;color:var(--muted);line-height:1.9;margin-top:12px}
+    .bottle-system-list,.bottle-list-box{display:grid;gap:10px}
+    .bottle-system-row,.bottle-item-row{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px dashed rgba(255,255,255,.14);font-size:.95rem;flex-wrap:wrap;gap:8px;color:var(--text)}
+    .bottle-system-row .price,.bottle-item-row .price{font-family:var(--font-en);color:var(--gold-l);font-weight:700}
+    .info-notes{background:rgba(255,45,138,.07);border:1px solid rgba(255,45,138,.4);border-radius:12px;padding:26px;box-shadow:0 0 30px rgba(255,45,138,.1)}
+    .info-notes h4{color:var(--pink);font-family:var(--font-en);letter-spacing:.1em;margin-bottom:12px;font-size:1.05rem}
+    .info-notes ul{display:grid;gap:10px;font-size:.9rem;color:var(--text)}
+    .info-notes strong{color:var(--gold-l)}
+
+    .menu-columns{display:grid;grid-template-columns:1fr;gap:40px;max-width:900px;margin:0 auto}
+    .menu-category-title{font-size:1.5rem}
+    .menu-group-title{font-family:var(--font-en);color:var(--cyan);font-size:1.05rem;letter-spacing:.12em;margin:26px 0 10px;border-left:3px solid var(--cyan);padding-left:12px;text-shadow:0 0 12px rgba(39,224,234,.45)}
+    .menu-group-title:first-of-type{margin-top:0}
+    .menu-items-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px 20px;font-size:.95rem;color:var(--muted);margin-bottom:16px}
+    .menu-items-grid li{padding:6px 0;border-bottom:1px dashed rgba(255,255,255,.1)}
+    .bottle-item-row .price{font-size:1.05rem}
+
+    .insta-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:40px}
+    .insta-grid img{aspect-ratio:1/1;object-fit:cover;border-radius:10px;filter:brightness(.8) saturate(1.1);border:1px solid rgba(255,255,255,.08);transition:.3s}
+    .insta-grid img:hover{filter:brightness(1);border-color:var(--pink);box-shadow:0 0 24px rgba(255,45,138,.4)}
+    .sns-buttons{display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
+
+    .access-box{display:grid;grid-template-columns:1.1fr 1fr;gap:36px;background:linear-gradient(180deg,var(--card2),var(--card));padding:40px;border-radius:14px;border:1px solid var(--line)}
+    .info-list div{display:grid;grid-template-columns:95px 1fr;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.09);font-size:.95rem}
+    .info-list dt{font-family:var(--font-en);color:var(--gold);font-weight:700}
+    .info-list dd strong{color:#fff}
+    .access-map iframe{width:100%;height:100%;min-height:280px;border-radius:10px;filter:invert(.92) hue-rotate(180deg) saturate(.7) brightness(.9)}
+
+    .site-footer{background:#000;padding:44px 0;text-align:center;font-size:.85rem;color:var(--muted);border-top:1px solid var(--line)}
+    .mobile-bottom-bar{display:none}
+
+    @media(max-width:768px){
+      .section{padding:72px 0}
+      .nav-list{display:none}
+      .access-box{grid-template-columns:1fr;padding:24px 18px}
+      .insta-grid{grid-template-columns:repeat(2,1fr)}
+      .system-box,.menu-category-box,.concept-lead{padding:26px 18px}
+      .mobile-bottom-bar{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;bottom:0;left:0;width:100%;height:60px;background:rgba(0,0,0,.9);backdrop-filter:blur(12px);border-top:1px solid var(--line);z-index:999}
+      .bottom-item{display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:.7rem;border-right:1px solid rgba(255,255,255,.08);color:var(--text)}
+      .bottom-item:last-child{border-right:none}
+      .bottom-item span{font-family:var(--font-en);font-size:.62rem;color:var(--gold)}
+    }
+    @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+  </style>
+</head>
+<body>
+
+  <!-- ==================== ヘッダー ==================== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#top" class="header-logo">
+        <img src="logo.png" alt="ACT II ロゴ">
+      </a>
+      <nav>
+        <ul class="nav-list">
+          <li><a href="#concept">CONCEPT</a></li>
+          <li><a href="#system">SYSTEM</a></li>
+          <li><a href="#menu">MENU</a></li>
+          <li><a href="#access">ACCESS</a></li>
+          <li><a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" class="btn-neon nav-btn">Instagram</a></li>
+          <li><a href="https://www.tiktok.com/@act2ii" target="_blank" rel="noopener noreferrer" class="btn-tiktok nav-btn">TikTok</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ==================== 1. トップ画面 ==================== -->
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content container">
+        <img src="logo.png" alt="ACT II ロゴ" class="hero-logo-img">
+        
+        <p class="hero-lead">
+          <strong>ここから、第二幕。</strong><br>
+          
+        </p>
+        <div class="hero-buttons">
+          <a href="#concept" class="btn btn-neon">『ACT II』の楽しみ方</a>
+          <a href="#system" class="btn btn-gold">料金システム</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. コンセプト ==================== -->
+    <section id="concept" class="section bg-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-en">CONCEPT</span>
+          <h2 class="section-ja">最高の音響と歌とお酒。<br>どんな自分でいてもいい、みんなのおうち。</h2>
+        </div>
+
+        <div class="concept-lead">
+          <h3><span>「歌っても聴き専でもOK！ゆっくり飲んでも、たくさん飲んで盛り上がるのもOK！」</span></h3>
+          <p>
+            『ACT II（アクトツー）』は、ありのままの自分でいられる場所を提供します。<br>
+            <strong>「夢を追いかけているスタッフ」や「歌うまスタッフ」など、個性豊かなスタッフ</strong>がお迎えするカラオケバーです。<br>
+            心地よい歌声をBGMにゆっくりと美味しいお酒を楽しんだり、スタッフとデュエットや合いの手で盛り上がったり、過ごし方は自由自在！どんな自分でもいい、誰もが主役になれる夜をお届けします。
+          </p>
+        </div>
+
+        <div class="feature-grid">
+          <div class="feature-card">
+            <img src="1.jpeg" alt="歌うまスタッフの歌声">
+            <div class="feature-card-body">
+              <span class="feature-num">STYLE 01 : LISTEN &amp; SING</span>
+              <h4>好きな曲から、ふたりを知る</h4>
+              <p>食事のあとは、音楽を楽しむデートへ。「どんな曲が好き？」から、思い出話や意外な共通点が見つかる。ふたりで歌っても、スタッフの歌声を聴いても。スタッフがさりげない会話のきっかけを作り、ふたりのペースを大切にします。</p>
+            </div>
+          </div>
+
+          <div class="feature-card">
+            <img src="2.jpeg" alt="一緒に歌って盛り上がる">
+            <div class="feature-card-body">
+              <span class="feature-num">STYLE 02 : TALK &amp; SESSION</span>
+              <h4>もう一軒、もう一曲。</h4>
+              <p>まだ話し足りない。もう少し一緒にいたい。そんな夜の二次会に。懐かしい曲で思い出話に花を咲かせたり、みんなが知っている曲で盛り上がったり。歌う人も、聴く人も、それぞれの楽しみ方で。友人や同僚との夜の続きを、ACTIIでどうぞ。</p>
+            </div>
+          </div>
+
+          <div class="feature-card">
+            <img src="3.jpg" alt="お酒と空間">
+            <div class="feature-card-body">
+              <span class="feature-num">STYLE 03 : DRINK &amp; PARTY</span>
+              <h4>聴き入る一曲も、沸き立つ一曲も。</h4>
+              <p>じっくり聴きたいバラードから、みんなで口ずさむ定番曲まで。その日の気分に合わせて、幅広い歌を楽しめます。自分の十八番を披露するのも、歌うまスタッフの歌声に聴き入るのも。歌の上手さを気にせず、歌いたい人も聴きたい人も楽しめる場所です。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. 料金システム ==================== -->
+    <section id="system" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-en">SYSTEM &amp; CHARGE</span>
+          <h2 class="section-ja">料金システム</h2>
+          <p class="section-desc">カラオケ無料（FREE）！安心の明朗会計システムです。</p>
+        </div>
+
+        <div class="system-container">
+          <!-- 飲み放題システム -->
+          <div class="system-box">
+            <h3 class="system-box-title">＜ 飲み放題システム ＞</h3>
+            <p class="charge-intro">
+              <strong>【通常チャージ（入店料）】 1,100円 / お一人様（初回のみ）</strong>
+            </p>
+            <div class="time-slot-list">
+              <div class="time-slot-item">
+                <span class="time-slot-label">1部（20:00〜22:00）</span>
+                <span class="time-slot-price">アルコール 800円/30分 ｜ ソフトドリンク 550円/30分</span>
+              </div>
+              <div class="time-slot-item">
+                <span class="time-slot-label">2部（22:00〜25:00）</span>
+                <span class="time-slot-price">アルコール 1,350円/30分 ｜ ソフトドリンク 1,050円/30分</span>
+              </div>
+              <div class="time-slot-item">
+                <span class="time-slot-label">3部（25:00〜29:00）</span>
+                <span class="time-slot-price">アルコール 550円/30分 ｜ ソフトドリンク 550円/30分</span>
+              </div>
+            </div>
+            <p class="system-subtext">
+              ※上記料金はすべて税込・サービス料込みになっております。<br>
+              ※時間料金には指定ドリンク飲み放題・カラオケ・席利用が含まれます。<br>
+              ※貸切に関しては、別途ご相談ください。
+            </p>
+          </div>
+
+          <!-- ボトル利用システム -->
+          <div class="system-box">
+            <h3 class="system-box-title">＜ ボトル利用システム ＞</h3>
+            <div class="bottle-system-list">
+              <div class="bottle-system-row">
+                <span>ボトルチャージ（2時間）</span>
+                <span class="price">¥3,000（税抜） [税込 ¥3,300]</span>
+              </div>
+              <div class="bottle-system-row">
+                <span>延長料金（1時間ごと）</span>
+                <span class="price">¥1,500（税抜） [税込 ¥1,650]</span>
+              </div>
+              <div class="bottle-system-row">
+                <span>割材（氷・水・ソーダ・お茶等）</span>
+                <span class="price" style="color: #ddd; font-family: var(--font-ja);">無料 ※レッドブル・オレンジ・グレープフルーツは除く</span>
+              </div>
+              <div class="bottle-system-row">
+                <span>ボトル保管期間</span>
+                <span class="price" style="color: #ddd; font-family: var(--font-ja);">3ヶ月</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 注意事項 -->
+          <div class="info-notes">
+            <h4>＜ 注意事項 ＞</h4>
+            <ul>
+              <li>・<strong>【完全キャッシュレス】</strong> 当店はキャッシュレス決済のみ（現金不可）です。各種クレジットカード、電子マネー、QRコード決済をご利用いただけます。</li>
+              <li>・<strong>【延長システム】</strong> お時間は基本自動延長制となります。（満席時は2時間制）</li>
+              <li>・<strong>【清掃・破損料】</strong> 店内で嘔吐や設備等の著しい破損があった場合、清掃・修繕費として 20,000円 を頂戴いたします。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. メニュー ==================== -->
+    <section id="menu" class="section bg-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-en">ALL-YOU-CAN-DRINK &amp; BOTTLE</span>
+          <h2 class="section-ja">飲み放題・ボトル＆ショットメニュー</h2>
+          <p class="section-desc">充実のラインナップで楽しい夜を演出します。</p>
+        </div>
+
+        <div class="menu-columns">
+          
+          <!-- 飲み放題メニュー -->
+          <div class="menu-category-box">
+            <h3 class="menu-category-title">ALL-YOU-CAN-DRINK（飲み放題）</h3>
+            
+            <h4 class="menu-group-title">＜ ビール ＞</h4>
+            <ul class="menu-items-grid">
+              <li>アサヒスーパードライ</li>
+              <li>アサヒドライゼロ（ノンアルコール）</li>
+            </ul>
+
+            <h4 class="menu-group-title">＜ ウィスキー ＞</h4>
+            <ul class="menu-items-grid">
+              <li>ウィスキー（ロック / ストレート / ソーダ / コーラ / ジンジャーエール）</li>
+            </ul>
+
+            <h4 class="menu-group-title">＜ 焼酎・サワー ＞</h4>
+            <ul class="menu-items-grid">
+              <li>レモンサワー / グレープフルーツサワー</li>
+              <li>ウーロンハイ / ジャスミンハイ</li>
+              <li>緑茶ハイ / 麦茶ハイ</li>
+              <li>とうもろこしのひげ茶ハイ</li>
+              <li>トマトハイ / 無糖紅茶ハイ / レモンティーハイ</li>
+              <li>芋焼酎（ロック / 水割り / ソーダ / お茶割り各種）</li>
+              <li>麦焼酎（ロック / 水割り / ソーダ / お茶割り各種）</li>
+            </ul>
+
+            <h4 class="menu-group-title">＜ 梅酒 ＞</h4>
+            <ul class="menu-items-grid">
+              <li>梅酒（ロック / ストレート / 水割り / ソーダ）</li>
+            </ul>
+
+            <h4 class="menu-group-title">＜ カクテル ＞</h4>
+            <ul class="menu-items-grid">
+              <li>カシス / ライチ / ジントニック</li>
+              <li>パッソア / ピーチ / ウォッカ</li>
+            </ul>
+
+            <h4 class="menu-group-title">＜ ソフトドリンク ＞</h4>
+            <ul class="menu-items-grid">
+              <li>ウーロン茶 / 緑茶 / 麦茶 / ジャスミン茶</li>
+              <li>コーン茶（ひげ茶） / レモンティー / 無糖紅茶</li>
+              <li>トマトジュース / オレンジ / グレープフルーツ</li>
+              <li>マンゴージュース / コーラ / ジンジャーエール / トニックウォーター</li>
+            </ul>
+          </div>
+
+          <!-- ウィスキーボトル ＆ ショットメニュー -->
+          <div class="menu-category-box">
+            <h3 class="menu-category-title">WHISKY BOTTLES &amp; SHOTS</h3>
+            
+            <h4 class="menu-group-title">＜ ウィスキーボトル ＞</h4>
+            <div class="bottle-list-box">
+              <div class="bottle-item-row"><span>ニッカ フロンティア</span><span class="price">¥11,000（税抜） [税込 ¥12,100]</span></div>
+              <div class="bottle-item-row"><span>【新】 ニッカ 竹鶴 ピュアモルト</span><span class="price">¥18,000（税抜） [税込 ¥19,800]</span></div>
+              <div class="bottle-item-row"><span>ニッカ シングルモルト 余市</span><span class="price">¥25,000（税抜） [税込 ¥27,500]</span></div>
+              <div class="bottle-item-row"><span>ニッカ シングルモルト 宮城峡</span><span class="price">¥25,000（税抜） [税込 ¥27,500]</span></div>
+              <div class="bottle-item-row"><span>ニッカ セッション</span><span class="price">¥18,000（税抜） [税込 ¥19,800]</span></div>
+              <div class="bottle-item-row"><span>ラングス グレンゴイン 10年</span><span class="price">¥16,000（税抜） [税込 ¥17,600]</span></div>
+              <div class="bottle-item-row"><span>ブッシュミルズ</span><span class="price">¥9,000（税抜） [税込 ¥9,900]</span></div>
+              <div class="bottle-item-row"><span>ブッシュミルズ シングルモルト 10年</span><span class="price">¥18,000（税抜） [税込 ¥19,800]</span></div>
+              <div class="bottle-item-row"><span>ブッシュミルズ シングルモルト 12年</span><span class="price">¥22,000（税抜） [税込 ¥24,200]</span></div>
+              <div class="bottle-item-row"><span>ブッシュミルズ ブラックブッシュ</span><span class="price">¥13,000（税抜） [税込 ¥14,300]</span></div>
+              <div class="bottle-item-row"><span>マッカラン ダブルカスク</span><span class="price">¥32,000（税抜） [税込 ¥35,200]</span></div>
+              <div class="bottle-item-row"><span>シーバスリーガル ミズナラ</span><span class="price">¥16,000（税抜） [税込 ¥17,600]</span></div>
+            </div>
+
+            <h4 class="menu-group-title" style="margin-top: 30px;">＜ ショット ＞</h4>
+            <div class="bottle-list-box">
+              <div class="bottle-item-row"><span>テキーラ クエルボ</span><span class="price">¥800（税抜） [税込 ¥880]</span></div>
+              <div class="bottle-item-row"><span>テキーラ 1800 レポサド</span><span class="price">¥1,200（税抜） [税込 ¥1,320]</span></div>
+              <div class="bottle-item-row"><span>テキーラ 1800 アネホ</span><span class="price">¥1,500（税抜） [税込 ¥1,650]</span></div>
+              <div class="bottle-item-row"><span>テキーラ マンゴークリーム</span><span class="price">¥900（税抜） [税込 ¥990]</span></div>
+              <div class="bottle-item-row"><span>コカレロ</span><span class="price">¥900（税抜） [税込 ¥990]</span></div>
+              <div class="bottle-item-row"><span>コカボム</span><span class="price">¥1,100（税抜） [税込 ¥1,210]</span></div>
+              <div class="bottle-item-row"><span>イエーガーマイスター</span><span class="price">¥800（税抜） [税込 ¥880]</span></div>
+              <div class="bottle-item-row"><span>テキーラ観覧車</span><span class="price">¥8,000（税抜） [税込 ¥8,800]</span></div>
+            </div>
+
+            <h4 class="menu-group-title" style="margin-top: 30px;">＜ スペシャル ＞</h4>
+            <div class="bottle-list-box">
+              <div class="bottle-item-row"><span>世界一周 ※要注意！</span><span class="price">¥5,000（税抜） [税込 ¥5,500]</span></div>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. SNS (Instagram & TikTok) ==================== -->
+    <section class="section" style="text-align: center;">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-en">SNS</span>
+          <h2 class="section-ja">スタッフの歌唱動画・最新情報</h2>
+          <p class="section-desc">スタッフの歌声や店内の雰囲気、本日の営業情報はInstagram・TikTokでチェック！</p>
+        </div>
+
+        <div class="insta-grid">
+          <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=500&q=80" alt="ボーカル写真">
+          <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=500&q=80" alt="ステージ写真">
+          <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=500&q=80" alt="ドリンク写真">
+          <img src="https://images.unsplash.com/photo-1574096079513-d8259312b785?auto=format&fit=crop&w=500&q=80" alt="バー店内写真">
+        </div>
+
+        <div class="sns-buttons">
+          <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" class="btn btn-neon">Instagramを見る</a>
+          <a href="https://www.tiktok.com/@act2ii" target="_blank" rel="noopener noreferrer" class="btn btn-tiktok">TikTokを見る (@act2ii)</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. アクセス ==================== -->
+    <section id="access" class="section bg-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-en">ACCESS &amp; INFO</span>
+          <h2 class="section-ja">店舗情報・アクセス</h2>
+        </div>
+
+        <div class="access-box">
+          <dl class="info-list">
+            <div>
+              <dt>SHOP</dt>
+              <dd><strong>KARAOKE BAR ACT II（アクトツー）</strong></dd>
+            </div>
+            <div>
+              <dt>OPEN</dt>
+              <dd><strong>20:00 - 05:00（翌5:00）</strong></dd>
+            </div>
+            <div>
+              <dt>CLOSE</dt>
+              <dd>年中無休（※臨時休業はInstagramにて告知）</dd>
+            </div>
+            <div>
+              <dt>ADDRESS</dt>
+              <dd>〒160-0022 東京都新宿区新宿3丁目20-3 ニューサンパークビル別館 6F</dd>
+            </div>
+            <div>
+              <dt>ACCESS</dt>
+              <dd>新宿三丁目駅 徒歩1分 / 新宿駅 東口 徒歩4分</dd>
+            </div>
+            <div>
+              <dt>PAYMENT</dt>
+              <dd>完全キャッシュレス（現金不可）<br>各種クレジットカード・電子マネー・QR決済対応</dd>
+            </div>
+          </dl>
+
+          <div class="access-map">
+            <iframe 
+              src="https://maps.google.com/maps?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E6%96%B0%E5%AE%BF3%E4%B8%81%E7%9B%AE20-3+%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B5%E3%83%B3%E3%83%91%E3%83%BC%E3%82%AF%E3%83%93%E3%83%AB%E5%88%A5%E9%A4%A8&t=&z=16&ie=UTF8&iwloc=&output=embed" 
+              style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="ACT II Map">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== フッター ==================== -->
+  <footer class="site-footer">
+    <p>&copy; 2026 KARAOKE BAR ACT II. All Rights Reserved.</p>
+  </footer>
+
+  <!-- ==================== スマホ専用・下部固定バー ==================== -->
+  <div class="mobile-bottom-bar">
+    <a href="#concept" class="bottom-item"><span>CONCEPT</span>魅力</a>
+    <a href="#system" class="bottom-item"><span>SYSTEM</span>料金</a>
+    <a href="#menu" class="bottom-item"><span>MENU</span>メニュー</a>
+    <a href="https://www.tiktok.com/@act2ii" target="_blank" rel="noopener noreferrer" class="bottom-item"><span>TIKTOK</span>動画</a>
+    <a href="#access" class="bottom-item"><span>MAP</span>地図</a>
+  </div>
+
+</body>
+</html>
